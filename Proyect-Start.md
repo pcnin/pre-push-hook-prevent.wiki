@@ -11,4 +11,7 @@ git remote add origin git@github.com:[company]/[repository-name].git
 git push -u origin master
 ```
 
-### 
+### Clone an existing repository from the command line
+```
+git clone git@github.com:pcnin/pre-push-hook-prevent.git
+```
