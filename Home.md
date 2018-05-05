@@ -1,0 +1,14 @@
+### New angular proyect in local
+```
+ng new [proyect-name]
+```
+### New SSH key in your github profile.
+[generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+
+### Push an existing repository from the command line
+```
+git remote add origin git@github.com:[company]/[repository-name].git
+git push -u origin master
+```
+
+### 
